@@ -1,7 +1,11 @@
-plugins { id 'com.android.application' }
+plugins { 
+    id 'com.android.application' 
+}
+
 android {
     namespace 'com.freddy.ffvndrag'
     compileSdk 28
+
     defaultConfig {
         applicationId "com.freddy.ffvndrag"
         minSdk 26
@@ -9,6 +13,7 @@ android {
         versionCode 1
         versionName "1.0"
     }
+
     buildTypes {
         release {
             minifyEnabled false
