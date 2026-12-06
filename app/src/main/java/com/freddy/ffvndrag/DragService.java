@@ -26,7 +26,7 @@ public class DragService extends AccessibilityService {
         Path path = new Path();
         path.moveTo(centerX, centerY);
         // Kéo từ tâm màn hình lên 400 pixel. Số càng lớn kéo càng cao.
-        path.lineTo(centerX, centerY - 400); 
+        path.lineTo(centerX, centerY - 800); 
 
         GestureDescription.StrokeDescription stroke = new GestureDescription.StrokeDescription(path, 0, 50);
         GestureDescription gesture = new GestureDescription.Builder().addStroke(stroke).build();
